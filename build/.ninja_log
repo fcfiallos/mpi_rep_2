@@ -1,0 +1,7 @@
+# ninja log v7
+83	496	7911728467755204	CMakeFiles/repasoMPII_punto_punto.dir/Debug/escala_grises.cpp.obj	d42cde64172bfcfc
+11	4742	7911732124608565	CMakeFiles/repasoMPII_punto_punto.dir/Debug/main.cpp.obj	ffb330c9dcb4966f
+4815	7289	7911732172649013	Debug/repasoMPII_punto_punto.exe	fac6cd8d1c916ea5
+89	1837	7912383629115892	CMakeFiles/repaso_mpi_colectivo.dir/Debug/escala_grises.cpp.obj	b392b64ce244a31d
+35	5199	7912383628547551	CMakeFiles/repaso_mpi_colectivo.dir/Debug/main_colectivo.cpp.obj	785cb07f637d6b21
+5200	8951	7912383680217040	Debug/repaso_mpi_colectivo.exe	a14d2b54070c08e7

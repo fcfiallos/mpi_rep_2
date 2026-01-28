@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repasoMPII_punto_punto.dir\\Debug\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repasoMPII_punto_punto.dir\\Debug\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/Debug/escala_grises.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repasoMPII_punto_punto.dir\\Release\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repasoMPII_punto_punto.dir\\Release\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/Release/escala_grises.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repasoMPII_punto_punto.dir\\RelWithDebInfo\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repasoMPII_punto_punto.dir\\RelWithDebInfo\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir/RelWithDebInfo/escala_grises.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repaso_mpi_colectivo.dir\\Debug\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/Debug/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repaso_mpi_colectivo.dir\\Debug\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/Debug/escala_grises.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\Release\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/Release/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\Release\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/Release/escala_grises.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\RelWithDebInfo\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_rep_2/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\RelWithDebInfo\\escala_grises.cpp.obj -c C:\\tools\\Proyectos\\mpi_rep_2\\escala_grises.cpp",
+  "file": "C:/tools/Proyectos/mpi_rep_2/escala_grises.cpp",
+  "output": "C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/escala_grises.cpp.obj"
+}
+]

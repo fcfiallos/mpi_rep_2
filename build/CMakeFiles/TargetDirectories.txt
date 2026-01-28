@@ -1,0 +1,4 @@
+C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repasoMPII_punto_punto.dir
+C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/repaso_mpi_colectivo.dir
+C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/edit_cache.dir
+C:/tools/Proyectos/mpi_rep_2/build/CMakeFiles/rebuild_cache.dir
